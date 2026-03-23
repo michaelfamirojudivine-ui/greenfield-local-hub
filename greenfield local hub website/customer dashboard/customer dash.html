@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenfield Local Hub | Customer Dashboard</title>
+  <link rel="stylesheet" href="customer dash.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+
+    <div class="logo">
+      <img src="images/logo.png" alt="logo">
+      <span>Greenfield <strong>LOCAL</strong></span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="produce.html">Produce</a></li>
+      <li><a href="customer-dashboard.html" class="active-link">My Account</a></li>
+      <li><a href="checkout.html">Basket</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="login.html" class="logout-btn">Logout</a>
+    </div>
+
+  </nav>
+</header>
+
+
+<main class="dashboard-main">
+
+<section class="welcome-box">
+  <h1>Welcome back, Customer</h1>
+  <p>
+    You can view your recent orders, check delivery status, and continue shopping
+    through the Greenfield Local Hub system.
+  </p>
+</section>
+
+
+<section class="stats-grid">
+
+  <div class="stat-card">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <h2>12</h2>
+    <p>Total Orders</p>
+  </div>
+
+  <div class="stat-card">
+    <i class="fa-solid fa-clock"></i>
+    <h2>3</h2>
+    <p>Pending</p>
+  </div>
+
+  <div class="stat-card">
+    <i class="fa-solid fa-truck"></i>
+    <h2>5</h2>
+    <p>Out for Delivery</p>
+  </div>
+
+  <div class="stat-card">
+    <i class="fa-solid fa-check"></i>
+    <h2>4</h2>
+    <p>Completed</p>
+  </div>
+
+</section>
+
+
+
+<section class="orders-section">
+
+<h2>Recent Orders</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Order ID</th>
+<th>Date</th>
+<th>Method</th>
+<th>Status</th>
+<th>Total</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>#1021</td>
+<td>12/02/2026</td>
+<td>Collection</td>
+<td class="pending">Pending</td>
+<td>£8.90</td>
+</tr>
+
+<tr>
+<td>#1020</td>
+<td>10/02/2026</td>
+<td>Delivery</td>
+<td class="delivery">Out for delivery</td>
+<td>£14.20</td>
+</tr>
+
+<tr>
+<td>#1019</td>
+<td>08/02/2026</td>
+<td>Collection</td>
+<td class="done">Completed</td>
+<td>£6.50</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+
+
+<section class="quick-links">
+
+<a href="produce.html" class="quick-btn">
+<i class="fa-solid fa-basket-shopping"></i>
+Shop Produce
+</a>
+
+<a href="checkout.html" class="quick-btn">
+<i class="fa-solid fa-cart-arrow-down"></i>
+View Basket
+</a>
+
+<a href="login.html" class="quick-btn">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</a>
+
+</section>
+
+
+</main>
+
+
+
+<footer class="site-footer">
+
+<div class="footer-top-links">
+<a href="#">Support</a>
+<a href="#">Privacy</a>
+<a href="#">Terms</a>
+</div>
+
+<div class="footer-bottom">
+<span>Greenfield Local Hub</span>
+<span>support@glhmail.com</span>
+</div>
+
+</footer>
+
+
+</body>
+</html>
