@@ -34,7 +34,8 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 .logo {
@@ -59,7 +60,8 @@ a {
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 28px;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .nav-links a {
